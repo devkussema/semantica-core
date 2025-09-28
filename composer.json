@@ -1,12 +1,12 @@
 {
-    "name": "semantica/core",
-    "description": "Framework PHP modular Semântica - Núcleo principal",
+    "name": "augustokussema/semantica-core",
+    "description": "Semantica Framework Core - Modern OOP PHP framework engine",
     "type": "library",
-    "license": "MIT",
+    "license": "MIT", 
     "authors": [
         {
             "name": "Augusto Kussema",
-            "email": "augusto@semantica.dev"
+            "email": "dev.kussema@gmail.com"
         }
     ],
     "require": {
